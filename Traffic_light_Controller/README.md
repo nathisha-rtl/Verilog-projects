@@ -27,7 +27,7 @@ This project implements a Traffic Light Controller using Verilog HDL. It control
 The design was simulated using EDA Playground, and the output was analyzed using EPWave.
 
 ### Simulation Waveform
-![Simulation Waveform](waveform.png)
+![Simulation Waveform](Signal_Controller_Waveform.png)
 
 ## Learning Outcomes
 - Understanding Finite State Machines (FSM)
